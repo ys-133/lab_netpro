@@ -79,13 +79,11 @@ async def main():
     await send_test_message(MESSAGE_RECIPIENT, MESSAGE_TEXT)
 
 
-if __name__ == "__main__":
-    # Запуск клиента. При первом запуске он попросит номер телефона
-    # и код подтверждения в консоли.
+async def run():
     print("[*] Подключение к Telegram...")
-    client.start()
+    await client.start()
     print("[+] Успешно подключено!\n")
-    
-    # Запуск асинхронного main loop
-    client.loop.run_until_complete(main())
-    print("\n[*] Скрипт завершил работу.")
+    await main()
+
+if __name__ == "__main__":
+    asyncio.run(run())

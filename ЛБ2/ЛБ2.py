@@ -4,7 +4,7 @@ from datetime import datetime, timedelta
 
 app = Flask(__name__)
 
-# --- [Easy] Проста обробка запиту GET. Повертати “Hello World!” ---
+# --- [Easy] Проста обробка запиту GET. Повертати "Hello World!" ---
 @app.route("/")
 def hello_world():
     return "Hello World!"

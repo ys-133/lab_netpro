@@ -1,5 +1,0 @@
-API_ID = 123456  # Замена на int ID
-API_HASH = 'YOUR_API_HASH_HERE' # Замена на строковый хеш
-
-# Имя сессии (создаст файл .session в папке)
-SESSION_NAME = 'anon_session'

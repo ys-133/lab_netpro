@@ -1,6 +1,7 @@
 import sqlite3
 from flask import Flask, request, jsonify, g
 from functools import wraps
+import os
 
 app = Flask(__name__)
 DB_NAME = "shop.db"
@@ -141,7 +142,7 @@ def delete_item(item_id):
 
 if __name__ == '__main__':
     # Ініціалізація БД перед запуску
-    if not sqlite3.os.path.exists(DB_NAME):
+    if not os.path.exists(DB_NAME):
         init_db()
     else:
         # Переконаємось, що таблиці існують навіть якщо файл є
